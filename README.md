@@ -103,3 +103,11 @@ Default local URLs:
 - This repository is structured as a monorepo but does not currently use npm/pnpm/yarn workspaces at the root.
 - Each package manages its own dependencies and lockfile.
 - For deeper backend details and route coverage, see `resume-tailor-api/README.md`.
+
+## Operational notes
+
+Source-verified behavior that the quick start does not spell out:
+
+- `resume-tailor-api/docs/resume-ingest-merge.md` — what resume ingest stores when the model returns an empty field, an empty string, or a non-empty list.
+- `resume-tailor-api/docs/job-technology-names.md` — which job-description technology elements become match names.
+- `resume-tailor-frontend/docs/job-technology-rows.md` — how those elements show up on the job card and the cover-letter form.
