@@ -111,3 +111,4 @@ See `frontend.MD` for payload shapes and sample responses.
 - All TypeScript imports use explicit `.js` suffixes (NodeNext compatibility).
 - Repositories export typed helpers with dedicated `*.types.ts`.
 - Prompts for every LLM-driven workflow live in `src/prompts/basePrompts.ts` for consistent output.
+- What resume ingest keeps from the raw text versus the model: `docs/resume-ingest-merge.md`. Which job-technology names are matched: `docs/job-technology-names.md`. Index: `docs/README.md`.
