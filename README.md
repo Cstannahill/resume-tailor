@@ -103,3 +103,10 @@ Default local URLs:
 - This repository is structured as a monorepo but does not currently use npm/pnpm/yarn workspaces at the root.
 - Each package manages its own dependencies and lockfile.
 - For deeper backend details and route coverage, see `resume-tailor-api/README.md`.
+
+## Operational notes
+
+Source-verified behavior that the quick start does not spell out:
+
+- `resume-tailor-api/docs/line-breaks-and-json-literals.md` — which newline sequences split an ingested resume, and how JSON `null` / `false` and fenced model text are parsed.
+- `resume-tailor-frontend/docs/upload-and-export-line-breaks.md` — what a `.txt` upload and a cover-letter export do with those same line breaks.
