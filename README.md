@@ -103,3 +103,10 @@ Default local URLs:
 - This repository is structured as a monorepo but does not currently use npm/pnpm/yarn workspaces at the root.
 - Each package manages its own dependencies and lockfile.
 - For deeper backend details and route coverage, see `resume-tailor-api/README.md`.
+
+## Operational notes
+
+Source-verified behavior that the quick start does not spell out:
+
+- `resume-tailor-api/docs/reindex-and-file-window.md` — a second index replaces the matched project row, and the file sample is the first 250 paths the walker emits.
+- `resume-tailor-frontend/docs/reindex-form-and-project-card.md` — the index form omits a blank description, and the project card shows that column after a manual refetch.
