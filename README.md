@@ -103,3 +103,10 @@ Default local URLs:
 - This repository is structured as a monorepo but does not currently use npm/pnpm/yarn workspaces at the root.
 - Each package manages its own dependencies and lockfile.
 - For deeper backend details and route coverage, see `resume-tailor-api/README.md`.
+
+## Operational notes
+
+Source-verified behavior that the quick start does not spell out:
+
+- `resume-tailor-api/docs/tailor-content-and-recommendations.md` — which string tailor stores in `content`, and how the saved recommendations differ from the HTTP body.
+- `resume-tailor-frontend/docs/cover-letter-form-and-silent-validation.md` — cover-letter form floors, forms that hide Zod errors, and how the textarea chooses letter text.
