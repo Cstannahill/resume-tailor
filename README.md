@@ -103,3 +103,10 @@ Default local URLs:
 - This repository is structured as a monorepo but does not currently use npm/pnpm/yarn workspaces at the root.
 - Each package manages its own dependencies and lockfile.
 - For deeper backend details and route coverage, see `resume-tailor-api/README.md`.
+
+## Operational notes
+
+Source-verified behavior that the quick start does not spell out:
+
+- `resume-tailor-api/docs/conversation-question-shapes.md` — how coaching `question` / `nextQuestion` values become the stored `currentQuestion` string.
+- `resume-tailor-frontend/docs/coach-next-question-shapes.md` — how the persona coach card renders those same values.
